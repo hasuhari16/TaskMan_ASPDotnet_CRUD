@@ -1,0 +1,14 @@
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\bin\Debug\net8.0\TaskMan.Models.deps.json
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\bin\Debug\net8.0\TaskMan.Models.runtimeconfig.json
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\bin\Debug\net8.0\TaskMan.Models.dll
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\bin\Debug\net8.0\TaskMan.Models.pdb
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.csproj.AssemblyReference.cache
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.AssemblyInfoInputs.cache
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.AssemblyInfo.cs
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.csproj.CoreCompileInputs.cache
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.dll
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\refint\TaskMan.Models.dll
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.pdb
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\TaskMan.Models.genruntimeconfig.cache
+D:\2025\VS Studio\C#\Projects\Internship\TaskManagerCRUD\TaskManagerCRUD\TaskMan.Models\obj\Debug\net8.0\ref\TaskMan.Models.dll
